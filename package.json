@@ -1,0 +1,25 @@
+{
+  "name": "fusion-megas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fusión de Megas — draft en línea de 2 jugadores: 8 rondas de 3 Megas al azar; cada uno arma una fusión (stats, tipo y habilidad de Megas distintas) para pelear después en Showdown",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "sprites": "node scripts/fetch-sprites.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "pokemon-showdown": "0.11.11",
+    "typescript": "5.7.3",
+    "vite": "6.2.0",
+    "vitest": "3.0.9"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

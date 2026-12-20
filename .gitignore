@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+# Sprites bajados localmente (npm run sprites) desde el servidor de sprites de Pokémon Showdown.
+public/sprites/
